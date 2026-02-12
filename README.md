@@ -1,46 +1,81 @@
 # Reagan Nyauma Trivia Project
 
-## Description
-This is a trivia quiz application that allows users to test their knowledge on various topics. Users can customize the quiz by selecting the number of questions, category, difficulty level, and question type. The app features a countdown timer for each question and displays the user's score and time taken at the end of the quiz.
+trivia time! is a dynamic, configurable quiz application built with vanilla JavaScript, HTML, and CSS. Users can generate custom quizzes based on topic, difficulty, and question type, with real-time scoring and strict time constraints.
+
+>This project was built as a frontend engineering exercise focused on asynchronous data handling, UI state management, and precise timing logic.
 
 ## Features
 - Customizable quiz options:
+
   - Number of questions (1–50)
-  - Category (e.g., General Knowledge, Science, Vehicles)
+
+  - Category selection
+
   - Difficulty (Easy, Medium, Hard)
+
   - Question type (Multiple Choice, True/False)
-- Countdown timer for each question.
-- Displays the user's score and total time taken at the end of the quiz.
-- Option to restart the quiz.
 
-## Technologies Used
-- **HTML**: For structuring the application.
-- **CSS**: For styling the user interface.
-- **JavaScript**: For quiz logic, timer functionality, and dynamic updates.
+- Real-time countdown timer per question
 
-## How to Run the Project
-1. Clone the repository:
+- Dynamic score tracking
 
-   ```bash
-   git clone <repository-url>
-   ```
-2. Navigate to the project directory:
+- Performance summary at completion
 
-    ```bash
-    cd reagan-nyauma-trivia-project
-    ```
-3. Open the **index.html** file in your browser
+- Instant visual feedback for correct and incorrect answers
 
-    ```bash
-    open index.html
-    ```
+- Quiz restart and regeneration support
 
-## How to Use
-1. Customize the quiz by selecting the number of questions, category, difficulty, and type.
-2. Click the "START QUIZ" button to begin.
-3. Answer each question before the timer runs out.
-4. View your score and total time taken at the end of the quiz.
-5. Click "NEW QUIZ" to restart.
+## Technical Highlights
+
+- Built using pure JavaScript without frontend frameworks
+
+- Dynamic DOM rendering and state synchronization
+
+- Timer-driven UI state transitions and lifecycle management
+
+- API-driven question generation
+
+- Logical separation between UI rendering, application state, and data fetching flows
+
+- Defensive handling of timeouts, invalid inputs, and async race conditions
+
+## Tech Stack
+- **HTML5**
+- **CSS3**
+- **JavaScript(ES6+)**
+
+## Architecture Overview
+```
+index.html     → UI structure
+style.css      → Layout & styling
+script.js      → Application logic, state handling & API integration
+assets/        → Images & static resources
+```
+
+## Setup & Usage
+
+**Run locally**
+
+```bash
+git clone https://github.com/kuro-zetsu/trivia-time.git
+cd trivia-time
+open index.html
+```
+
+*(No build step or dependencies required.)*
+
+## User Flow
+1. Configure quiz parameters (questions, category, difficulty, type)
+
+2. Start quiz
+
+3. Answer timed questions
+
+4. Receive real-time feedback
+
+5. Review final performance summary
+
+6. Restart quiz as needed
 
 
 ## Screenshots
@@ -71,3 +106,15 @@ This is a trivia quiz application that allows users to test their knowledge on v
 - Results page after attempting at least one question
 
 ![results](./assets/results-sample.png)
+
+## Possible Improvements
+
+- User authentication & saved score history
+
+- Leaderboards & multiplayer mode
+
+- Mobile-first responsive UI
+
+- Progressive Web App (PWA) support
+
+- Unit testing for timer and state logic
