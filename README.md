@@ -1,4 +1,4 @@
-# Reagan Nyauma Trivia Project
+# trivia time!
 
 trivia time! is a dynamic, configurable quiz application built with vanilla JavaScript, HTML, and CSS. Users can generate custom quizzes based on topic, difficulty, and question type, with real-time scoring and strict time constraints.
 
